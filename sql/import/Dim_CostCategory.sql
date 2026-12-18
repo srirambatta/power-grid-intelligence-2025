@@ -1,0 +1,1 @@
+SELECT Category AS CostCategory FROM rpt.brd_DimCostCategory;

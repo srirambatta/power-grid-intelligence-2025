@@ -1,0 +1,1 @@
+SELECT [Date],Period,Category AS CostCategory,CostGBP FROM rpt.brd_FactBalancingCost;

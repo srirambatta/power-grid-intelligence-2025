@@ -1,0 +1,1 @@
+SELECT Fuel,FuelLabel FROM rpt.brd_DimFuel;

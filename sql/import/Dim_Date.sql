@@ -1,0 +1,1 @@
+SELECT [Date],[Year],MonthNumber,LEFT(DATENAME(month,[Date]),3) AS [Month],YearMonth,WeekStart,DayType,ExpectedSlots AS ExpectedPeriods FROM rpt.brd_DimDate;

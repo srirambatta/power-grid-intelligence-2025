@@ -1,0 +1,3 @@
+SELECT [Date],CAST(SWITCHOFFSET(IssuedAt,'+00:00') AS datetime2) AS IssuedUTC,ForecastMW,ActualMW,MatchedSlots,ErrorMW,AbsErrorMW,CAST(ErrorMW AS float)*ErrorMW AS SquaredError,CAST(AbsErrorMW AS float)/NULLIF(ActualMW,0) AS AbsolutePctError,
+CASE WHEN ErrorMW < -500 THEN 'Under by >500 MW' WHEN ErrorMW > 500 THEN 'Over by >500 MW' WHEN ErrorMW IS NOT NULL THEN 'Within 500 MW' END AS ErrorBand
+FROM rpt.brd_FactEveningPeakForecast;

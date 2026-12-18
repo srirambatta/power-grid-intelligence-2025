@@ -1,0 +1,1 @@
+SELECT Period,CONCAT('SP',RIGHT(CONCAT('0',Period),2)) AS PeriodLabel,CASE WHEN Period<=48 THEN CONVERT(char(5),DATEADD(minute,(Period-1)*30,CONVERT(datetime2,'19000101')),108) END AS NominalClock48 FROM rpt.brd_DimSettlementPeriod;
